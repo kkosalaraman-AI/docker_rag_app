@@ -1,0 +1,26 @@
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+venv312/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Git files
+.git/
+.gitignore
+
+# IDE settings
+.vscode/
+
+# Logs
+*.log
+
+# Local vector stores and model caches
+faiss_index/
+.cache/

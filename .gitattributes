@@ -1,0 +1,6 @@
+# Preserve binary files without line-ending conversion
+*.pdf -text
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.webp -text

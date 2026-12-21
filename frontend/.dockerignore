@@ -1,0 +1,22 @@
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+venv312/
+.venv/
+
+# Environment variables
+.env
+.env.*
+
+# Git files
+.git/
+.gitignore
+
+# IDE settings
+.vscode/
+
+# Logs
+*.log
